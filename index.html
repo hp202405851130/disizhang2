@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>新闻资讯网页</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft Yahei", sans-serif;
+        }
+        .news-container {
+            width: 1200px;
+            margin: 20px auto;
+            border: 1px solid #e0e0e0;
+            padding: 20px;
+            background-color: #fff;
+            box-shadow: 0 0 10px rgba(0,0,0,0.05);
+        }
+        .news-wrapper {
+            display: flex;
+            justify-content: space-between;
+        }
+        .left-section {
+            width: 65%;
+        }
+        .right-section {
+            width: 33%;
+            background-color: #f9f9f9;
+            padding: 15px;
+            border: 1px solid #eee;
+        }
+        .news-item {
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 1px dashed #ccc;
+        }
+        .news-item h4 {
+            font-size: 16px;
+            color: #333;
+            margin: 10px 0;
+            font-weight: bold;
+        }
+        .news-item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 5px;
+            margin-bottom: 10px;
+        }
+        .news-item p {
+            font-size: 14px;
+            color: #666;
+            line-height: 1.6;
+        }
+        .right-section h3 {
+            font-size: 18px;
+            color: #e63946;
+            margin-bottom: 20px;
+            padding-bottom: 5px;
+            border-bottom: 2px solid #e63946;
+        }
+        .hot-news li {
+            margin-bottom: 15px;
+            list-style: none;
+            padding-bottom: 10px;
+            border-bottom: 1px dotted #ccc;
+        }
+        .hot-news li a {
+            text-decoration: none;
+            color: #333;
+            font-size: 14px;
+            display: block;
+        }
+        .hot-news li a:hover {
+            color: #e63946;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="news-container">
+        <div class="news-wrapper">
+            <div class="left-section">
+                <!-- 新闻1 -->
+                <div class="news-item">
+                    <h4>飞行700多亿公里的旅行者1号，为何不会撞上太空中的小行星？</h4>
+                    <img src=c:\Users\黄鹏\Desktop\Lab4-2-130-黄鹏\d60b4a6224e8160062de7df67e23ccae.jpg"" alt="新闻图片1">
+                    <p>作者：太空探索 | 2025-04-08</p >
+                </div>
+                <!-- 新闻2 -->
+                <div class="news-item">
+                    <h4>欧洲探测器从42公里外传回木卫三高清照片</h4>
+                    <img src="c:\Users\黄鹏\Desktop\Lab4-2-130-黄鹏\d60b4a6224e8160062de7df67e23ccae.jpg" alt="新闻图片2">
+                    <p>作者：天文观测 | 2025-04-07</p >
+                </div>
+                <!-- 新闻3 -->
+                <div class="news-item">
+                    <h4>为什么太空没有氧气，陨石在太空燃烧却会发光？</h4>
+                    <img src=c:\Users\黄鹏\Desktop\Lab4-2-130-黄鹏\e0aa8d33672ddd12b054659baa9a0efb.jpg"" alt="新闻图片3">
+                    <p>作者：科学揭秘 | 2025-04-06</p >
+                </div>
+            </div>
+            <div class="right-section">
+                <h3>相关热文推荐</h3>
+                <ul class="hot-news">
+                    <li><a href=" ">日媒批了不尊重中国：一个热门，国漫一出手才叫绝</a ></li>
+                    <li><a href="#">惊现“八月十二”血月，预示不祥？科学家给出新解释</a ></li>
+                    <li><a href="#">热议！中国首颗探日卫星“夸父一号”最新成果发布</a ></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
